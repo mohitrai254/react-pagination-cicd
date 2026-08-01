@@ -1,4 +1,4 @@
-// This is an integration file
+# This is an integration file
 name: Integration
 
 on:
