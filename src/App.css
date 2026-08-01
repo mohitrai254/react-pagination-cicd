@@ -1,0 +1,57 @@
+.app-container{
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.main-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.search-bar{
+  width: 800px;
+  height: 20px;
+}
+
+.product-container{
+  width: 300px;
+  height:300px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid black;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-container img{
+  width: 200px;
+  height: 200px;
+}
+
+.page{
+  border: 1px solid black;
+  gap: 2px;
+  padding: 5px;
+  margin: 2px;
+}
+
+.page-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.page-box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.arrow{
+  height: 30px;
+  width: 30px;
+}
