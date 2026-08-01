@@ -1,9 +1,9 @@
-# This is integration file
+# This is deploy file
 name: Deploy
 
 on:
   push:
-    branches: [ "master" ]
+    branches: [ "main" ]
 
 
 jobs:
